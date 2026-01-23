@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plant Growth Advisor</title>
+  <style>
+    body { font-family: Arial; padding: 20px; max-width: 500px; margin: auto; }
+    input, button { padding: 5px 10px; font-size: 16px; margin: 10px 0; }
+    #results { margin-top: 20px; padding: 10px; border: 1px solid #ccc; border-radius: 8px; background: #f9f9f9; }
+    #result { font-weight: bold; margin-top: 5px; }
+  </style>
+</head>
+<body>
+
+  <h1>Plant Growth Advisor</h1>
+
+  <label for="weeks">Enter number of weeks:</label>
+  <input type="number" id="weeks" min="0" placeholder="e.g., 1">
+
+  <button type="button" onclick="showAction()">Check Action</button>
+
+  <!-- Results container -->
+  <div id="results">
+    <p id="amountPlants"></p>
+    <p id="result"></p>
+  </div>
+
+  <!-- Link to your JS file -->
+  <script src="index.js"></script>
+</body>
+</html>
